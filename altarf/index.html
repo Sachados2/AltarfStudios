@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALTARF GAMES — Cold day y otros mundos por explorar</title>
+<meta name="description" content="ALTARF GAMES (AltarftStudio) es mi estudio de videojuegos en pixel art. Aquí está Cold day, el juego que estoy desarrollando, y quién soy yo, SachaDos.">
+<link rel="icon" type="image/png" href="assets/img/logo-altarf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <a class="brand" href="#inicio" aria-label="ALTARF GAMES, inicio">
+    <img src="assets/img/logo-altarf.png" width="512" height="377" alt="">
+    <span>Altarf Games</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#estudio">El estudio</a>
+    <a href="#juegos">Cold day</a>
+    <a href="#dentro">Dentro del juego</a>
+    <a href="#desarrollador">Quién soy</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="inicio">
+    <h1 aria-label="We build worlds worth exploring.">
+      <span class="l">We build</span>
+      <span class="l">worlds</span>
+      <span class="l">worth</span>
+      <span class="l">exploring.</span>
+    </h1>
+    <div class="hero-side">
+      <img class="crab" src="assets/img/logo-altarf.png" width="512" height="377" alt="Logo de ALTARF GAMES: un cangrejo en pixel art">
+      <p>Hago videojuegos en pixel art, de a poquito y a mi manera.</p>
+      <a class="btn" href="#juegos">Mira Cold day</a>
+    </div>
+    <div class="px px1" aria-hidden="true"></div><div class="px px2" aria-hidden="true"></div>
+  </section>
+
+  <section class="studio" id="estudio">
+    <h2>Un estudio chiquito con ganas de hacer cosas grandes.</h2>
+    <div class="studio-text">
+      <p>ALTARF GAMES, o AltarftStudio si prefieres, es mi estudio de videojuegos. El cangrejo del logo avanza de lado, se agarra fuerte y no para de explorar, y me gusta que el estudio se parezca un poco a eso.</p>
+      <p>Ahora mismo estoy metido de lleno en Cold day: un juego donde bajas a una mina, sacas recursos y te enfrentas a lo que vive en las cuevas. Lo estoy haciendo con Godot Engine.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Estilo</dt><dd>Pixel art</dd></div>
+      <div><dt>Motor</dt><dd>Godot Engine</dd></div>
+      <div><dt>Versión actual</dt><dd>0.15.0 en desarrollo</dd></div>
+      <div><dt>Idioma del juego</dt><dd>Español</dd></div>
+    </dl>
+  </section>
+
+  <section class="games" id="juegos">
+    <div class="games-head">
+      <h2>Cold day</h2>
+      <p>Mi juego en desarrollo, y dos huecos esperando lo que venga después.</p>
+    </div>
+
+    <article class="featured">
+      <div class="video-frame">
+        <video controls preload="none" poster="assets/img/poster.jpg" playsinline>
+          <source src="assets/video/altarf-gameplay.mp4" type="video/mp4">
+          Tu navegador no reproduce video. <a href="assets/video/altarf-gameplay.mp4">Descargar el video</a>.
+        </video>
+      </div>
+      <div class="featured-info">
+        <p class="tag">En desarrollo · v0.15.0</p>
+        <h3>Baja, saca y sobrevive.</h3>
+        <p>Bajas a la mina, eliges una región, sacas recursos y vuelves a la base para fabricar y equiparte. Más abajo te esperan las cuevas con oleadas de enemigos.</p>
+        <p class="meta">Hecho con Godot Engine</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="inside" id="dentro">
+    <div class="inside-head">
+      <h2>Dentro del juego</h2>
+      <p>Cuatro momentos sacados del video. Toca una captura para verla en grande.</p>
+    </div>
+    <ul class="shots">
+      <li class="s1"><button data-full="assets/img/cap-9.jpg" data-alt="Base de la mina con almacén, mesa de trabajo y armero"><img src="assets/img/cap-9.jpg" alt="Base de la mina con almacén, mesa de trabajo y armero" loading="lazy"></button>
+        <p><strong>La base.</strong> Aquí guardas tus recursos, fabricas cosas, te equipas y tomas el montacargas para bajar a la mina.</p></li>
+      <li class="s2"><button data-full="assets/img/cap-15.jpg" data-alt="Vagoneta sobre rieles junto a un cristal azul brillante"><img src="assets/img/cap-15.jpg" alt="Vagoneta sobre rieles junto a un cristal azul brillante" loading="lazy"></button>
+        <p><strong>Los rieles.</strong> Una vagoneta, una lámpara y un cristal azul que brilla en la pared.</p></li>
+      <li class="s3"><button data-full="assets/img/cap-21.jpg" data-alt="Cueva con hongos gigantes de color violeta y una linterna"><img src="assets/img/cap-21.jpg" alt="Cueva con hongos gigantes de color violeta y una linterna" loading="lazy"></button>
+        <p><strong>La cueva de los hongos.</strong> Hongos gigantes violetas y pasarelas de madera.</p></li>
+      <li class="s4"><button data-full="assets/img/cap-27.jpg" data-alt="Combate contra una oleada de enemigos en una sala de la cueva"><img src="assets/img/cap-27.jpg" alt="Combate contra una oleada de enemigos en una sala de la cueva" loading="lazy"></button>
+        <p><strong>Las oleadas.</strong> Barra de vida, enemigos por sala y una racha que sube hasta el frenesí.</p></li>
+    </ul>
+    <p class="access">Ya tiene opciones para pantalla completa, temblor de cámara, pausa en los golpes, estela al esquivar y destellos reducidos.</p>
+  </section>
+
+  <section class="games more">
+    <div class="slots">
+      <div class="slot"><img src="assets/img/logo-altarf.png" width="512" height="377" alt=""><span>Próximamente</span></div>
+      <div class="slot"><img src="assets/img/logo-altarf.png" width="512" height="377" alt=""><span>Próximamente</span></div>
+    </div>
+  </section>
+
+  <section class="dev" id="desarrollador">
+    <div class="dev-mark" aria-hidden="true">SD</div>
+    <div class="dev-body">
+      <h2>Hola, soy SachaDos.</h2>
+      <p>Soy quien está detrás de ALTARF GAMES. En mi GitHub me presento como desarrollador mediocre, y así seguimos: aprendiendo y construyendo. Las novedades las subo a mi Instagram y el código lo encuentras en mi GitHub.</p>
+      <p class="gh"><strong>SachaDos</strong> <span>@Sachados2</span><br>Desarrollador Mediocre</p>
+      <div class="links">
+        <a class="btn" href="https://www.instagram.com/mrn.2k6/" target="_blank" rel="noopener noreferrer">Instagram @mrn.2k6</a>
+        <a class="btn alt" href="https://github.com/Sachados2" target="_blank" rel="noopener noreferrer">GitHub Sachados2</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <img src="assets/img/logo-altarf.png" width="512" height="377" alt="">
+  <p>© <span id="year">2026</span> ALTARF GAMES · AltarftStudio · Hecho por SachaDos</p>
+  <a href="https://www.instagram.com/mrn.2k6/" target="_blank" rel="noopener noreferrer">Instagram</a>
+  <a href="https://github.com/Sachados2" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <a href="#inicio">Volver arriba</a>
+</footer>
+
+<dialog id="lightbox" aria-label="Captura ampliada">
+  <form method="dialog"><button class="close" aria-label="Cerrar">Cerrar</button></form>
+  <img alt="">
+</dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
